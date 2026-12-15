@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Документы, отчёты и PDF из ваших данных — Даниил</title>
+<style>
+  :root { --bg:#0b1020; --bg2:#111a33; --acc:#14b8a6; --txt:#e2e8f0; --mut:#94a3b8; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:linear-gradient(135deg,#0b1020,#0e1a2f 60%,#0b2427);
+         color:var(--txt); font:16px/1.55 -apple-system,"Segoe UI",Roboto,Arial,sans-serif; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  header { padding: 64px 0 32px; }
+  .tag { display:inline-block; background:var(--acc); color:#062a26; font-weight:700;
+         font-size:13px; letter-spacing:.4px; padding:6px 14px; border-radius:999px; }
+  h1 { font-size: 40px; line-height:1.15; margin:18px 0 12px; }
+  .lead { color:var(--mut); font-size:18px; max-width: 640px; }
+  h2 { font-size: 26px; margin: 44px 0 14px; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; }
+  .card { background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.08);
+          border-radius:14px; padding:18px; }
+  .card b { display:block; font-size:17px; margin-bottom:6px; }
+  .card .price { color:var(--acc); font-weight:700; margin-top:10px; display:block; }
+  .card p { margin:6px 0 0; color:var(--mut); font-size:14.5px; }
+  .steps { counter-reset: s; list-style:none; padding:0; }
+  .steps li { padding:12px 0 12px 44px; position:relative; border-bottom:1px solid rgba(255,255,255,.06); }
+  .steps li::before { counter-increment: s; content: counter(s); position:absolute; left:0; top:12px;
+     width:28px; height:28px; border-radius:50%; background:var(--acc); color:#062a26;
+     font-weight:700; display:flex; align-items:center; justify-content:center; font-size:14px; }
+  a.btn { display:inline-block; background:var(--acc); color:#062a26; font-weight:700;
+          padding:12px 20px; border-radius:12px; text-decoration:none; margin:8px 8px 0 0; }
+  a.btn.ghost { background:transparent; color:var(--txt); border:1px solid rgba(255,255,255,.25); }
+  .ex { display:flex; flex-wrap:wrap; gap:12px; }
+  .ex a { color:var(--txt); text-decoration:none; border:1px solid rgba(255,255,255,.12);
+          border-radius:12px; padding:14px 16px; background:rgba(255,255,255,.03); }
+  .ex span { display:block; color:var(--mut); font-size:13px; margin-top:4px; }
+  footer { margin:56px 0 40px; color:var(--mut); font-size:13.5px; border-top:1px solid rgba(255,255,255,.08); padding-top:18px; }
+  .note { color:var(--mut); font-size:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <span class="tag">ДОКУМЕНТЫ · ОТЧЁТЫ · PDF</span>
+  <h1>Аккуратный отчёт или документ<br>из ваших данных — за день</h1>
+  <p class="lead">Собираю PDF из таблиц, текста и списков: титульный лист, содержание, таблицы,
+  графики, ровные разрывы страниц. Отдаю PDF и исходник, чтобы вы могли править сами.</p>
+  <a class="btn" href="#contact">Написать</a>
+  <a class="btn ghost" href="#examples">Посмотреть примеры</a>
+</header>
+
+<h2>Что делаю</h2>
+<div class="cards">
+  <div class="card"><b>Оформление по ГОСТ / методичке</b>
+    <p>Отчёт, курсовая, диплом: титульник, автосодержание, поля и шрифты, подписи, список источников.</p>
+    <span class="price">от 1 000 ₽ · 1 день</span></div>
+  <div class="card"><b>Отчёт из данных</b>
+    <p>Excel / Google Таблицы / CSV → PDF: сводные таблицы, графики, KPI, единый стиль.</p>
+    <span class="price">от 1 500 ₽ · 2 дня</span></div>
+  <div class="card"><b>Презентация в PDF</b>
+    <p>До 15 слайдов из вашего плана или таблицы: структура, цифры, диаграммы.</p>
+    <span class="price">от 1 500 ₽ · 2 дня</span></div>
+  <div class="card"><b>Автосборка отчёта</b>
+    <p>Скрипт, который раз в месяц собирает тот же отчёт из новой выгрузки — без ручной вёрстки.</p>
+    <span class="price">+1 500 ₽</span></div>
+</div>
+
+<h2 id="examples">Примеры</h2>
+<div class="ex">
+  <a href="sample_gost_report.pdf">Отчёт по ГОСТ 7.32 →<span>титульный лист, содержание, таблица, приложение</span></a>
+  <a href="sample_data_report.pdf">Отчёт по данным →<span>KPI, таблица по филиалам, график</span></a>
+</div>
+<p class="note">Оба примера — демо-данные, собраны из кода; ваш документ будет с вашим текстом и данными.</p>
+
+<h2>Как работаем</h2>
+<ol class="steps">
+  <li>Вы присылаете файл (Excel, Word, PDF, текст) и требования — ГОСТ, методичка или «как в примере».</li>
+  <li>Я показываю первый вариант в течение дня.</li>
+  <li>Две бесплатные правки: формулировки, порядок разделов, подписи.</li>
+  <li>Отдаю PDF и исходник + короткую инструкцию, как поправить самому.</li>
+</ol>
+<p class="note">Чего не делаю: не пишу текст работы за вас и не прохожу антиплагиат — только оформление и сборку.</p>
+
+<h2 id="contact">Связаться</h2>
+<p class="lead" style="font-size:16px">Напишите в сообщения на Авито или на Kwork — отвечу с оценкой срока и цены по вашему файлу.</p>
+<a class="btn" href="https://www.avito.ru/sankt-peterburg/predlozheniya_uslug/verstka_dokumentov_otchetov_pdf_iz_excel_8475819876">Написать на Авито</a>
+<a class="btn ghost" href="https://kwork.ru/user/dsk_dev">Профиль на Kwork</a>
+
+<footer>
+  Даниил · Санкт-Петербург · работаю удалённо, оплата по договорённости (самозанятый, чек НПД).
+</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" font-family="Arial, sans-serif">
+  <rect width="640" height="300" fill="#ffffff"/>
+  <line x1="80" y1="250" x2="600" y2="250" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="130" y="60" width="110" height="190" fill="#94a3b8"/>
+  <text x="185" y="50" text-anchor="middle" font-size="20" fill="#334155">3 ч</text>
+  <text x="185" y="275" text-anchor="middle" font-size="18" fill="#334155">вручную</text>
+  <rect x="380" y="222" width="110" height="28" fill="#14b8a6"/>
+  <text x="435" y="212" text-anchor="middle" font-size="20" fill="#0f766e">4 мин</text>
+  <text x="435" y="275" text-anchor="middle" font-size="18" fill="#334155">скрипт</text>
+</svg>
