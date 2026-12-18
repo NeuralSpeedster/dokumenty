@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI-аватар и ИИ-видео обзора недвижимости — Даниил</title>
+<style>
+  :root { --bg:#0b1020; --bg2:#111a33; --acc:#e9bc55; --txt:#e2e8f0; --mut:#94a3b8; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:linear-gradient(135deg,#0b1020,#0e1a2f 60%,#1d1707);
+         color:var(--txt); font:16px/1.55 -apple-system,"Segoe UI",Roboto,Arial,sans-serif; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  header { padding: 56px 0 20px; }
+  .tag { display:inline-block; background:var(--acc); color:#2a1f05; font-weight:700;
+         font-size:13px; letter-spacing:.4px; padding:6px 14px; border-radius:999px; }
+  h1 { font-size: 38px; line-height:1.15; margin:18px 0 12px; }
+  .lead { color:var(--mut); font-size:18px; max-width: 680px; }
+  h2 { font-size: 25px; margin: 40px 0 14px; }
+  .hero { display:flex; gap:26px; align-items:flex-start; flex-wrap:wrap; margin-top:22px; }
+  .phone { flex:0 0 auto; width:300px; border-radius:26px; overflow:hidden; border:1px solid rgba(255,255,255,.12);
+           background:#000; box-shadow:0 24px 60px rgba(0,0,0,.45); }
+  .phone video { display:block; width:100%; height:auto; }
+  .hero-text { flex:1 1 320px; min-width:280px; }
+  .hero-text ul { padding-left:20px; margin:10px 0 0; }
+  .hero-text li { margin:7px 0; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; }
+  .card { background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.08);
+          border-radius:14px; padding:18px; }
+  .card b { display:block; font-size:17px; margin-bottom:6px; }
+  .card p { margin:6px 0 0; color:var(--mut); font-size:14.5px; }
+  .card .price { color:var(--acc); font-weight:700; margin-top:10px; display:block; }
+  .steps { counter-reset: s; list-style:none; padding:0; }
+  .steps li { padding:12px 0 12px 44px; position:relative; border-bottom:1px solid rgba(255,255,255,.06); }
+  .steps li::before { counter-increment: s; content: counter(s); position:absolute; left:0; top:12px;
+     width:28px; height:28px; border-radius:50%; background:var(--acc); color:#2a1f05;
+     font-weight:700; display:flex; align-items:center; justify-content:center; font-size:14px; }
+  a.btn { display:inline-block; background:var(--acc); color:#2a1f05; font-weight:700;
+          padding:12px 20px; border-radius:12px; text-decoration:none; margin:8px 8px 0 0; }
+  a.btn.ghost { background:transparent; color:var(--txt); border:1px solid rgba(255,255,255,.25); }
+  .note { color:var(--mut); font-size:14px; }
+  footer { margin:56px 0 40px; color:var(--mut); font-size:13.5px; border-top:1px solid rgba(255,255,255,.08); padding-top:18px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <span class="tag">AI-АВАТАР · ИИ-ВИДЕО · REELS</span>
+  <h1>Обзор недвижимости с AI-аватаром:<br>генерация + монтаж конвейером</h1>
+  <p class="lead">Демо-ролик 28 секунд собран полностью из ИИ-материалов: портрет и интерьеры —
+  генерация изображений, движение камеры — image-to-video, говорящий аватар — HeyGen Avatar IV
+  с липсинком по озвучке, поверх — субтитры, стеклянные карточки и музыка в Remotion.</p>
+</header>
+
+<div class="hero">
+  <div class="phone">
+    <video src="ai_estate_demo.mp4" poster="ai_estate_poster.jpg" controls playsinline muted loop preload="metadata"></video>
+  </div>
+  <div class="hero-text">
+    <b>Как сделан ролик</b>
+    <ul>
+      <li><b>Картинки:</b> Nano Banana 2.1 — фотореалистичный интерьер и портрет эксперта;</li>
+      <li><b>Видео из фото:</b> image-to-video (Grok Imagine 1.5 Lite / Seedance / Veo 3.1) —
+          плавный проезд камеры, свет, движение штор;</li>
+      <li><b>AI-аватар:</b> HeyGen Avatar IV — оживление портрета по озвучке (липсинк, мимика, жесты);</li>
+      <li><b>Монтаж:</b> Remotion 4 + FFmpeg — караоке-субтитры по таймингам речи, инфографика,
+          пружинные появления, дакинг музыки, SFX, фирменные цвета;</li>
+      <li><b>Формат:</b> 1080×1920, 30 fps, H.264 + AAC, safe zone под интерфейс Reels/TikTok.</li>
+    </ul>
+    <a class="btn" href="https://t.me/NeuralSpeedster">Написать в Telegram</a>
+    <a class="btn ghost" href="reels.html">← Reels-конвейер</a>
+    <a class="btn ghost" href="index.html">Документы и отчёты</a>
+  </div>
+</div>
+
+<h2>Что можно заказать</h2>
+<div class="cards">
+  <div class="card"><b>Обзор объекта по фото</b>
+    <p>Из ваших фото интерьера/экстерьера — динамичные I2V-клипы, плашки с характеристиками,
+    субтитры, музыка, голос.</p>
+    <span class="price">3 500 ₽ · до 2 дней</span></div>
+  <div class="card"><b>Видео с AI-аватаром</b>
+    <p>Эксперт-аватар из фото (HeyGen): сценарий, озвучка, липсинк, монтаж под Reels/Shorts.</p>
+    <span class="price">от 3 500 ₽ · 1–2 дня</span></div>
+  <div class="card"><b>Пакет 30 видео в месяц</b>
+    <p>Единый шаблон под фирменный стиль, 1–2 ролика в день, правки в Telegram.</p>
+    <span class="price">75 000 ₽ / мес</span></div>
+  <div class="card"><b>Кинематографичные ИИ-вставки</b>
+    <p>Text-to-video / image-to-video по промпту: атмосферные сцены, перебивки, заставки.</p>
+    <span class="price">от 1 500 ₽ · 1 день</span></div>
+</div>
+
+<h2>Как это работает</h2>
+<ol class="steps">
+  <li>Присылаете фото/видео объекта, ТЗ или референс и фирменные цвета.</li>
+  <li>Пишу сценарий и раскадровку; генерирую кадры, клипы и озвучку по API.</li>
+  <li>Собираю ролик 1080×1920, даю 2 бесплатные правки.</li>
+  <li>Отдаю готовый MP4; по желанию — шаблон, чтобы серия собиралась быстрее.</li>
+</ol>
+<p class="note">Оплата по договорённости (самозанятый, чек НПД). Работаю удалённо.</p>
+
+<h2 id="contact">Связаться</h2>
+<p class="lead" style="font-size:16px">Напишите в Telegram — отвечу с оценкой срока и цены по вашему объекту.</p>
+<a class="btn" href="https://t.me/NeuralSpeedster">@NeuralSpeedster</a>
+<a class="btn ghost" href="https://kwork.ru/user/dsk_dev">Профиль на Kwork</a>
+
+<footer>
+  Даниил · Санкт-Петербург · работаю удалённо, оплата по договорённости (самозанятый, чек НПД).
+</footer>
+</div>
+</body>
+</html>
